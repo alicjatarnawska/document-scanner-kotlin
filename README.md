@@ -22,6 +22,12 @@ Android application for recognizing text from images using OCR technology.
 3. Extracted text is displayed
 4. User can copy or export to PDF
 
+## What I learned
+- CameraX integration
+- OCR processing with ML Kit
+- Jetpack Compose UI
+- PDF generation on Android
+
 ## Screenshots
 
 
